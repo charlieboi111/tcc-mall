@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    border: 1px solid purple;
+    width: 90%;
+    margin: auto;
+}
+
+body{
+    font-family: Helvetica;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.header{
+    width: 100%;
+    background: linear-gradient(#e21DD8, #8F3A8C);
+    height: 150px;
+    position: relative;
+}
+
+.header .nav{
+    /* border: 1px solid #fff; */
+    width: 18%;
+    position: absolute;
+    right: 20px;
+    top: 55px;
+}
+
+.nav a{
+    color: #fff;
+    font-size: 18px;
+    letter-spacing: 2px;
+    font-weight: bolder;
+    display: inline-block;
+    padding: 10px;
+}
+
+.nav a:hover{
+    color: #E2E2E2;
+}
+
+.header form{
+    position: absolute;
+    left: 35%;
+    top: 55px;
+}
+
+.header input[type=text]{
+    width: 300px;
+    height: 46.8px;
+    padding: 5px;
+}
+
+.header input[type=submit]{
+    width: 120px;
+    height: 45px;
+    background-color: cyan;
+    color: #fff;
+    font-weight: bolder;
+    border: none;
+    margin-left: -20px;
+}
+
+.header input[type=submit]{
+    background: gold;
+}
+
+.header .logo{
+    position: relative;
+    left: 40px;
+    top: 50px;
+}
+
+.logo span a{
+    color: gold;
+    font-family: cursive;
+    font-size: 50px;
+    margin-right: 5px;
+}
+
+.logo h3{
+    color: #fff;
+    font-size: 30px;
+}
+
+.mini{
+    border: 1px solid purple;
+    width: 20%;
+}
+
+.mini.mini1{
+    width: 100%;
+    border: 1px solid purple;
+}
+
+.mini1 li{
+    border-bottom: 1px solid purple;
+}
+
+.mini li a{
+    color:purple;
+    font-weight: bolder;
+    font-size: 18px;
+    display: block;
+    padding: 10px 20px;
+}
+
+.mini1 li a:hover{
+    background: #8F3A8C;
+    color: #fff;
+    text-decoration: underline;
+}
+
+.mini .mini2{
+    border: 1px solid purple;
+    width: 100%;
+    height: 200px;
+    margin-top: 5px;
+}
+
+.main{
+    width: 79%;
+    border: 1px solid purple;
+}
+
+.mini, .main{
+    float: left;
+}
+
+.product{
+    border: 1px solid purple;
+    width: 20%;
+    height: 450px;
+    margin: 20px 15px;
+    position: relative;
+    float: left;
+}
+
+.main img{
+    width: 100%;
+}
+
+.call-to-action{
+     background: linear-gradient(#e21DD8, #8F3A8C);
+     color: #fff;
+     padding: 10px;
+     position: absolute;
+     bottom: 5px;
+     left: 5px;
+}
+
+.footer{
+    clear: both;
+    background: linear-gradient(#e21DD8, #8F3A8C);
+    width: 100%;
+    height: 250px;
+    position: relative;
+}
+
+.contact{
+    position: relative;
+    float: right;
+    justify-content: center;
+    margin: 50px 20px;
+    text-align: center;
+}
+
+.socials{
+    position: absolute;
+    align-self: center;
+    margin-right: 50px;
+    
+}
+
+.links{
+    position: absolute;
+    text-align: justify;
+    margin-top: 30px;
+}
+
